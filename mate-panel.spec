@@ -13,7 +13,7 @@
 Summary:	The core programs for the MATE GUI desktop environment
 Name:		mate-panel
 Version:	1.28.7
-Release:	2
+Release:	3
 License:	GPLv2+ and LGPLv2+
 Group:		Graphical desktop/Other
 Url:		https://mate-desktop.org
