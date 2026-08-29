@@ -162,7 +162,7 @@ based on %{name}.
 	--enable-x11
 
 # remove unused-direct-shlib-dependency
-sed -i -e 's! -shared ! -Wl,--as-needed\0!g' libtool
+#sed -i -e 's! -shared ! -Wl,--as-needed\0!g' libtool
 
 %make_build
 
