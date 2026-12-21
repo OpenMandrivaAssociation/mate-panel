@@ -12,12 +12,13 @@
 
 Summary:	The core programs for the MATE GUI desktop environment
 Name:		mate-panel
-Version:	1.28.7
-Release:	3
+Version:	1.28.8
+Release:	1
 License:	GPLv2+ and LGPLv2+
 Group:		Graphical desktop/Other
 Url:		https://mate-desktop.org
-Source0:	https://pub.mate-desktop.org/releases/%{mate_ver}/%{name}-%{version}.tar.xz
+#Source0:	https://pub.mate-desktop.org/releases/%{mate_ver}/%{name}-%{version}.tar.xz
+Source0:	https://github.com/mate-desktop/mate-panel/releases/download/v%{version}/mate-panel-%{version}.tar.xz
 Source1:	om-panel.png
 
 BuildRequires:	automake
